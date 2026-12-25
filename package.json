@@ -1,0 +1,39 @@
+{
+  "name": "stonic",
+  "private": true,
+  "version": "0.1.0",
+  "license": "MIT",
+  "workspaces": [
+    "packages/sdk"
+  ],
+  "scripts": {
+    "dev": "next dev apps/web --webpack",
+    "build": "next build apps/web --webpack",
+    "start": "next start apps/web",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "build:sdk": "tsc -p packages/sdk"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "6.0.0",
+    "@fontsource-variable/jetbrains-mono": "6.0.0",
+    "@fontsource-variable/space-grotesk": "6.0.0",
+    "@starknet-io/get-starknet-wallet-standard": "6.0.6",
+    "@wallet-standard/app": "1.1.1",
+    "jspdf": "4.2.1",
+    "lucide-react": "1.96.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "starknet": "10.8.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}

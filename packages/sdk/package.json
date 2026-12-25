@@ -1,0 +1,1 @@
+{"name":"@stonic/sdk","version":"0.1.0","private":true,"license":"MIT","type":"module","main":"dist/index.js","types":"dist/index.d.ts","dependencies":{"starknet":"10.8.0","@starknet-io/get-starknet-wallet-standard":"6.0.6","@wallet-standard/app":"1.1.1"}}
