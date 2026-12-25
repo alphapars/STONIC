@@ -101,8 +101,8 @@ const content: Record<string, string[][]> = {
   roadmap: [
     [
       "Phase 1 · Functional MVP",
-      "Local prototype with wallet inspection, Lens, Forge, RPC and privacy demos. Public repository and deployment pending.",
-      "Cüzdan inceleme, Lens, Forge, RPC ve gizlilik demoları yerelde hazır. Depo ve yayın bekliyor.",
+      "The public release includes account inspection, Lens, Forge, live RPC on both networks and educational privacy previews.",
+      "Herkese açık sürüm hesap inceleme, Lens, Forge, iki ağda canlı RPC ve gizlilik demolarını içeriyor.",
     ],
     [
       "Phase 2 · Privacy infrastructure",
@@ -136,7 +136,7 @@ const content: Record<string, string[][]> = {
   ],
   changelog: [
     [
-      "0.1.0 · Local preview",
+      "0.1.0 · Public release",
       "Initial SDK, six tools, network status, English and Turkish interface, report exports and Sepolia transaction review.",
       "İlk SDK, altı araç, ağ durumu, İngilizce ve Türkçe arayüz, rapor dışa aktarma ve Sepolia işlem önizlemesi.",
     ],
@@ -161,8 +161,8 @@ const content: Record<string, string[][]> = {
   developers: [
     [
       "Local installation",
-      "Build the workspace from the source archive. The package is private and available locally.",
-      "Kaynak arşivinden çalışma alanını derleyin. Paket yerel kullanım içindir.",
+      "Clone the public repository and build the workspace. The package is private and available locally.",
+      "Herkese açık depoyu klonlayıp çalışma alanını derleyin. Paket yerel kullanım içindir.",
     ],
     [
       "API reference",
@@ -194,9 +194,14 @@ export function Guides({ page, t, tr }: Context & { page: string }) {
             <a href="https://github.com/starknet-io/get-starknet">
               Get Starknet
             </a>
-            {process.env.NEXT_PUBLIC_REPOSITORY_URL && (
-              <a href={process.env.NEXT_PUBLIC_REPOSITORY_URL}>STONIC GitHub</a>
-            )}
+            <a
+              href={
+                process.env.NEXT_PUBLIC_REPOSITORY_URL ||
+                "https://github.com/alphapars/STONIC"
+              }
+            >
+              STONIC GitHub
+            </a>
           </div>
         )}
       </section>

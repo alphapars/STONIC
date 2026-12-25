@@ -40,3 +40,15 @@ test("live receipt and report downloads", async ({ page }) => {
     expect((await download).suggestedFilename()).toContain(type.toLowerCase());
   }
 });
+
+test("Sepolia STRK20 receipt and visibility matrix", async ({ page }) => {
+  await page.goto("/lens");
+  await page.getByLabel("Network").selectOption("Sepolia");
+  await page.getByRole("button", { name: "Load STRK20 example" }).click();
+  await page.getByRole("button", { name: "Analyze" }).click();
+  await expect(page.getByText("SUCCEEDED")).toBeVisible({ timeout: 22000 });
+  await expect(page.getByText("20120734")).toBeVisible();
+  await page.getByRole("button", { name: "Protocol Action" }).click();
+  await expect(page.locator("pre")).toContainText("ExternalContractInvoked");
+  await expect(page.getByText("Protocol Protected")).toBeVisible();
+});

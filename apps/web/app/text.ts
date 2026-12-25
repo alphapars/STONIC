@@ -111,7 +111,7 @@ export const translations: Record<string, string> = {
   "Data handling": "Veri işleme",
   "Wallet privacy": "Cüzdan gizliliği",
   "Use of STONIC": "STONIC kullanımı",
-  "0.1.0 · Local preview": "0.1.0 · Yerel önizleme",
+  "0.1.0 · Public release": "0.1.0 · Herkese açık sürüm",
   "Quick start": "Hızlı başlangıç",
   "Private actions": "Özel işlemler",
   "Integration checks": "Entegrasyon kontrolleri",

@@ -111,6 +111,13 @@ export function Lab({
             ? t("Wallet approval is required.")
             : t("Educational demo. No protocol simulation or transaction.")}
         </p>
+        {!canLive && (
+          <p>
+            {tr
+              ? "Canlı işlem için Sepolia ağını seçin ve aynı ağda STRK20 destekli bir cüzdan bağlayın."
+              : "For live testing, select Sepolia and connect a STRK20 wallet on the same network."}
+          </p>
+        )}
         {!session ? (
           <button onClick={open}>{t("Connect Wallet")}</button>
         ) : (
@@ -213,6 +220,7 @@ export function Lab({
         </datalist>
         <label>
           {t("Amount in base units")}
+          {token === STRK && <small>1 STRK = 10¹⁸ FRI</small>}
           <input
             inputMode="numeric"
             value={amount}
@@ -343,6 +351,11 @@ export function Lab({
         {tx && (
           <>
             <pre>{tx}</pre>
+            <p>
+              {tr
+                ? "Cüzdan işlem hash’i döndürdü. Zincir sonucunu Voyager üzerinden kontrol edin."
+                : "The wallet returned a hash. Check the final receipt on Voyager."}
+            </p>
             <a
               href={"https://sepolia.voyager.online/tx/" + tx}
               target="_blank"

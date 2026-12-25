@@ -291,6 +291,21 @@ export function Tools(props: Context & { page: string }) {
                     : "Analyze",
             )}
           </button>
+          {page === "lens" && rpc.network === "Sepolia" && (
+            <button
+              type="button"
+              disabled={busy}
+              onClick={() => {
+                setReport(undefined);
+                fail("");
+                setValue(
+                  "0x408dc51bffe29354230d325a681d0caf1896968bf2a67acbb76111d7cc7bf1e",
+                );
+              }}
+            >
+              {tr ? "STRK20 örneğini yükle" : "Load STRK20 example"}
+            </button>
+          )}
           {wallet && session && (
             <button type="button" onClick={() => setValue(session.address)}>
               {t("Use connected wallet")}

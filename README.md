@@ -2,7 +2,9 @@
 
 Build Smarter. Verify Everything.
 
-A free, MIT-licensed Starknet toolkit for Mainnet and Sepolia. English is the default language. Turkish and dark mode are available in the header.
+A free, MIT-licensed Starknet toolkit for Mainnet and Sepolia. English is the default language. Turkish and a high-contrast mode are available in the header.
+
+[Live application](https://stonic-gamma.vercel.app) · [Source](https://github.com/alphapars/STONIC)
 
 ## Start locally
 
@@ -38,7 +40,7 @@ Open http://localhost:3000. The local SDK is a private npm workspace. No registr
 
 Defaults use PublicNode. Copy `.env.example` to `apps/web/.env.local` to override the two server-side RPC URLs. Use HTTPS endpoints with Starknet JSON-RPC 0.10 support. Set `NEXT_PUBLIC_REPOSITORY_URL` once the source repository has a public address. This is the only public environment setting.
 
-For Vercel, import the root directory and use the included configuration, Node 24, npm ci and npm run build. Set the RPC URLs in project environment variables. The output directory is `apps/web/.next`. Run the checks below after deployment. Vercel deployment and public repository creation are pending.
+For Vercel, import the root directory and use the included configuration, Node 24, npm ci and npm run build. Set the RPC URLs in project environment variables. The output directory is `apps/web/.next`. Run the checks below after deployment. The public deployment uses a direct Vercel source upload.
 
 ## Privacy and security
 

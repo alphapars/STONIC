@@ -53,7 +53,7 @@ export function Studio() {
   const page = Object.hasOwn(labels, route) ? route : "overview";
   const router = useRouter();
   const [tr, language] = useState(false),
-    [dark, theme] = useState(false),
+    [dark, theme] = useState(true),
     [net, network] = useState<Network>("Mainnet");
   const [menu, setMenu] = useState(false),
     [dialog, show] = useState(false),
@@ -264,7 +264,15 @@ export function Studio() {
           <p role="alert">{t(error)}</p>
         </dialog>
       )}
-      <div aria-hidden="true" className={page==="overview"?"backdrop":"backdrop interior"}><div/><div/><div/><div/></div>
+      <div
+        aria-hidden="true"
+        className={page === "overview" ? "backdrop" : "backdrop interior"}
+      >
+        <div />
+        <div />
+        <div />
+        <div />
+      </div>
       <main className="wrap">
         {mismatch && (
           <p className="warning">
@@ -296,7 +304,6 @@ export function Studio() {
                   </Link>
                 </div>
               </div>
-              
             </section>
             <form
               className="search"
@@ -426,6 +433,7 @@ export function Studio() {
         )}
       </main>
       <footer className="wrap">
+        <a href="https://github.com/alphapars/STONIC">GitHub ↗</a>
         <Link className="brand" href="/">
           <Mark />
           STONIC
