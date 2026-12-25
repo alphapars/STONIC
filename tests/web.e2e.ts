@@ -49,6 +49,8 @@ test("Sepolia STRK20 receipt and visibility matrix", async ({ page }) => {
   await expect(page.getByText("SUCCEEDED")).toBeVisible({ timeout: 22000 });
   await expect(page.getByText("20120734")).toBeVisible();
   await page.getByRole("button", { name: "Protocol Action" }).click();
-  await expect(page.locator("pre")).toContainText("ExternalContractInvoked");
+  await expect(
+    page.locator("pre").filter({ hasText: "ExternalContractInvoked" }),
+  ).toBeVisible();
   await expect(page.getByText("Protocol Protected")).toBeVisible();
 });
