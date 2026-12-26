@@ -1,3 +1,4 @@
+import { Documentation, Roadmap } from "./documentation";
 import { useState } from "react";
 import type { Context } from "./studio";
 const snippets = {
@@ -98,23 +99,6 @@ const content: Record<string, string[][]> = {
       "Starknet için gelişmiş gizlilik ve geliştirici araçları. STONIC, Mainnet ve Sepolia için ücretsiz, açık kaynaklı altyapıdır.",
     ],
   ],
-  roadmap: [
-    [
-      "Phase 1 · Functional MVP",
-      "The public release includes account inspection, Lens, Forge, live RPC on both networks and educational privacy previews.",
-      "Herkese açık sürüm hesap inceleme, Lens, Forge, iki ağda canlı RPC ve gizlilik demolarını içeriyor.",
-    ],
-    [
-      "Phase 2 · Privacy infrastructure",
-      "Validate Sepolia signing and shadow account lifecycles with compatible wallets. Prepare SDK distribution.",
-      "Uyumlu cüzdanlarla Sepolia imzasını ve Shadow hesap yaşam döngüsünü doğrula. SDK dağıtımını hazırla.",
-    ],
-    [
-      "Phase 3 · Ecosystem adoption",
-      "Plan developer integrations, automated scenarios and example applications.",
-      "Geliştirici entegrasyonlarını, otomatik senaryoları ve örnek uygulamaları planla.",
-    ],
-  ],
   "privacy-policy": [
     [
       "Data handling",
@@ -141,23 +125,6 @@ const content: Record<string, string[][]> = {
       "İlk SDK, altı araç, ağ durumu, İngilizce ve Türkçe arayüz, rapor dışa aktarma ve Sepolia işlem önizlemesi.",
     ],
   ],
-  docs: [
-    [
-      "Quick start",
-      "Select a network and enter an identifier. Choose its type before searching. Wallet Inspector separates account code from browser features. Lens reads public receipts and optional traces.",
-      "Ağ ve tanımlayıcı seçin. Aramadan önce türünü belirtin. Cüzdan inceleme hesap kodunu tarayıcı özelliklerinden ayırır. Lens açık makbuzları ve varsa izleri okur.",
-    ],
-    [
-      "Private actions",
-      "Use base units. Live signing requires a compatible Sepolia wallet. For helper invocations, supply calldata matching the ABI with ${openNoteIds[0]} for the output note. For shadow calls, resolve the identity first.",
-      "Temel birimleri kullanın. İmza için uyumlu Sepolia cüzdanı gerekir. Yardımcı çağrılarında ABI uyumlu calldata ve çıktı için ${openNoteIds[0]} kullanın. Shadow çağrılarında önce kimliği çözümleyin.",
-    ],
-    [
-      "Integration checks",
-      "Forge compares the ABI with the expected return structure. Review pool authorization, approvals and balance deltas in the source.",
-      "Forge ABI ile beklenen dönüş yapısını karşılaştırır. Havuz yetkisini, onayları ve bakiye farklarını kaynakta inceleyin.",
-    ],
-  ],
   developers: [
     [
       "Local installation",
@@ -172,6 +139,9 @@ const content: Record<string, string[][]> = {
   ],
 };
 export function Guides({ page, t, tr }: Context & { page: string }) {
+  if (page === "docs" || page === "project-docs")
+    return <Documentation page={page} t={t} />;
+  if (page === "roadmap") return <Roadmap t={t} tr={tr} />;
   return (
     <>
       <section className="panel">
@@ -188,7 +158,7 @@ export function Guides({ page, t, tr }: Context & { page: string }) {
             )}
           </div>
         ))}
-        {["developers", "docs"].includes(page) && (
+        {page === "developers" && (
           <div className="actions">
             <a href="https://strk20.starknet.io/docs/overview">STRK20</a>
             <a href="https://github.com/starknet-io/get-starknet">

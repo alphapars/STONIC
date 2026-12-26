@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 export function generateStaticParams() {
-  return "wallet privacy shadow lens forge developers about docs roadmap privacy-policy terms changelog"
+  return "wallet privacy shadow lens forge developers about docs roadmap privacy-policy terms changelog project-docs"
     .split(" ")
     .map((page) => ({ page }));
 }

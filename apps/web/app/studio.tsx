@@ -417,8 +417,12 @@ export function Studio() {
             </section>
           </>
         ) : (
-          <section className="workspace">
-            <h1>{t(labels[page])}</h1>
+          <section
+            className={page === "roadmap" ? "workspace roadmap" : "workspace"}
+          >
+            <h1 id="top" className={page === "roadmap" ? "sr-only" : undefined}>
+              {t(labels[page])}
+            </h1>
             {descriptions[page] && <p>{t(descriptions[page])}</p>}
             {pages.slice(0, 5).includes(page) ? (
               <Tools

@@ -12,6 +12,7 @@ export const labels: Record<string, string> = {
   "privacy-policy": "Privacy Policy",
   terms: "Terms",
   changelog: "Changelog",
+  "project-docs": "Project Docs",
 };
 export const descriptions: Record<string, string> = {
   wallet: "Inspect account contracts, balances and wallet capabilities.",
@@ -105,9 +106,12 @@ export const translations: Record<string, string> = {
   Copy: "Kopyala",
   Copied: "Kopyalandı",
   "Build Smarter. Verify Everything.": "Akıllıca geliştir. Her şeyi doğrula.",
-  "Phase 1 · Functional MVP": "Aşama 1 · İşlevsel MVP",
-  "Phase 2 · Privacy infrastructure": "Aşama 2 · Gizlilik altyapısı",
-  "Phase 3 · Ecosystem adoption": "Aşama 3 · Ekosistem kullanımı",
+  "Project Docs": "Proje Belgeleri",
+  Contents: "İçindekiler",
+  "Back to top": "Başa dön",
+  "Open full image": "Görseli tam boy aç",
+  "Privacy & Developer Infrastructure for Starknet":
+    "Starknet için Gizlilik ve Geliştirici Altyapısı",
   "Data handling": "Veri işleme",
   "Wallet privacy": "Cüzdan gizliliği",
   "Use of STONIC": "STONIC kullanımı",

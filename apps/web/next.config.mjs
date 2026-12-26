@@ -2,6 +2,7 @@ export default {
   poweredByHeader: false,
   webpack(config) {
     config.resolve.extensionAlias = { ".js": [".js", ".ts"] };
+    config.module.rules.push({ test: /\.md$/, type: "asset/source" });
     return config;
   },
   async headers() {
