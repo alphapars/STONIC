@@ -174,9 +174,6 @@ We are building towards an ecosystem where innovation is supported by reliable i
 
 ### 15 — Official Links
 
-Website:
-https://stonic-gamma.vercel.app/
-
 GitHub:
 https://github.com/alphapars/STONIC
 
