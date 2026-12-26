@@ -4,7 +4,7 @@ Build Smarter. Verify Everything.
 
 A free, MIT-licensed Starknet toolkit for Mainnet and Sepolia. English is the default language. Turkish and a high-contrast mode are available in the header.
 
-[Project overview](docs/Project.md) · [Developer documentation](docs/Developer.md) · [Source](https://github.com/alphapars/STONIC)
+[stonıc.xyz](https://xn--stonc-q4a.xyz/) · [Project overview](docs/Project.md) · [Developer documentation](docs/Developer.md) · [Source](https://github.com/alphapars/STONIC)
 
 ## Start locally
 
